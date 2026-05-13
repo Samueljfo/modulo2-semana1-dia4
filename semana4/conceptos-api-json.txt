@@ -1,55 +1,55 @@
 Conceptos básicos de API, JSON y validación – Módulo 2 Semana 1 Día 4
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Samuel Fermin
+Fecha: 12/05
+Nombre de la rama: samuel_fermin
 
 Responde con tus propias palabras.
 
 1. ¿Qué es una API?
 
-Respuesta:
+Respuesta: Es un conjunto de reglas y definiciones que permite que dos aplicaciones se comuniquen entre sí. Actúa como un "traductor" o intermediario para que un software pueda solicitar servicios o datos a otro de forma estandarizada.
 
 2. ¿Por qué se dice que una API permite comunicación entre cliente y servidor?
 
-Respuesta:
+Respuesta: Porque funciona como el punto de contacto: el cliente (como un navegador o App) envía una petición a través de la API, y el servidor procesa esa petición y devuelve una respuesta. Sin la API, el cliente no sabría qué "idioma" hablar para pedir datos al servidor.
 
 3. ¿Qué hace la ruta GET /api/propuestas?
 
-Respuesta:
+Respuesta: Se encarga de solicitar o leer la lista de todas las propuestas almacenadas. Es una operación de consulta que no modifica los datos en el servidor.
 
 4. ¿Qué hace la ruta POST /api/propuestas?
 
-Respuesta:
+Respuesta: Se utiliza para enviar y crear una nueva propuesta. A diferencia del GET, esta ruta recibe datos del cliente (normalmente en el cuerpo de la petición) para agregarlos al sistema.
 
 5. ¿Qué hace express.json() en esta práctica?
 
-Respuesta:
+Respuesta: Es un "middleware" que permite a Express entender los datos que vienen en formato JSON dentro del cuerpo (body) de las peticiones. Sin esto, el servidor recibiría los datos pero no sabría cómo leerlos como un objeto de JavaScript.
 
 6. ¿Qué hace JSON.stringify?
 
-Respuesta:
+Respuesta: Convierte un objeto o valor de JavaScript en una cadena de texto (string) en formato JSON. Es fundamental cuando quieres enviar datos a un servidor o guardarlos en un archivo de texto.
 
 7. ¿Qué hace JSON.parse?
 
-Respuesta:
+Respuesta: Hace lo contrario al anterior: toma una cadena de texto en formato JSON y la convierte en un objeto de JavaScript. Se usa para poder manipular los datos que acabas de leer de un archivo o recibir de una API.
 
 8. ¿Qué hace fs.readFileSync?
 
-Respuesta:
+Respuesta: Lee el contenido de un archivo de forma síncrona. Esto significa que el programa se detiene y espera a que el archivo se lea por completo antes de continuar con la siguiente línea de código.
 
 9. ¿Qué hace fs.writeFileSync?
 
-Respuesta:
+Respuesta: Escribe datos en un archivo de forma síncrona. Si el archivo ya existe, reemplaza su contenido; si no existe, lo crea. Al ser síncrono, bloquea la ejecución hasta que termina de escribir.
 
 10. ¿Por qué este ejercicio todavía no es una base de datos?
 
-Respuesta:
+Respuesta: Porque está usando archivos locales (como un .json). Una base de datos real gestiona mejor la concurrencia (muchos usuarios a la vez), ofrece mayor seguridad, permite relaciones complejas entre datos y es mucho más eficiente para buscar información masiva.
 
 11. ¿Qué significa validar campos antes de guardar una propuesta?
 
-Respuesta:
+Respuesta: Significa verificar que la información enviada por el usuario sea correcta y completa (por ejemplo: que el título no esté vacío, que la fecha sea válida o que un precio sea un número positivo) antes de escribirla en el archivo.
 
 12. ¿Por qué una API comunitaria debe responder con mensajes claros cuando falta información?
 
-Respuesta:
+Respuesta: Para que el usuario (o el programador que usa la API) sepa exactamente qué hizo mal y cómo corregirlo. Si la API solo falla en silencio o da un error genérico, es imposible saber si falta un campo obligatorio o si el formato es incorrecto.

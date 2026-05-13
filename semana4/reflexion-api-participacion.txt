@@ -1,8 +1,8 @@
 Reflexión sobre API, participación y comunicación responsable – Módulo 2 Semana 1 Día 4
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Samuel Fermin
+Fecha: 12/05
+Nombre de la rama: samuel_fermin
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -22,4 +22,4 @@ En tu respuesta menciona al menos tres de estas ideas:
 - reglas editoriales
 - moderación responsable
 
-Respuesta:
+Respuesta: Una plataforma comunitaria debe gestionar las propuestas con rigor técnico y ético para fortalecer la participación ciudadana, asegurando que cada voz sea escuchada de forma equitativa. Al validar y organizar la información, se garantiza la transparencia del proceso, permitiendo que los usuarios comprendan cómo se toman las decisiones y bajo qué criterios. El uso de un lenguaje claro y responsable es vital para evitar malentendidos y fomentar una convivencia digital sana, libre de estigmas. Finalmente, responder con claridad construye confianza comunitaria, transformando una simple herramienta tecnológica en un espacio seguro donde la trazabilidad de los datos respalda el compromiso social de la plataforma.
